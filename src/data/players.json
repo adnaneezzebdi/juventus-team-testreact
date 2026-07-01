@@ -1,0 +1,402 @@
+{
+    "formation": "4-3-3",
+    "team": "Juventus",
+    "players": [
+        {
+            "id": 1,
+            "name": "Michele Di Gregorio",
+            "role": "GK",
+            "roleLabel": "Portiere",
+            "number": 29,
+            "nationality": "Italia",
+            "photo": "/assets/michele-di-gregorio.avif",
+            "overall": 82,
+            "stats": {
+                "diving": 83,
+                "handling": 80,
+                "kicking": 74,
+                "reflexes": 84,
+                "speed": 55,
+                "positioning": 81
+            }
+        },
+        {
+            "id": 2,
+            "name": "Mattia Perin",
+            "role": "GK",
+            "roleLabel": "Portiere",
+            "number": 36,
+            "nationality": "Italia",
+            "photo": "/assets/mattia-perin.avif",
+            "overall": 78,
+            "stats": {
+                "diving": 79,
+                "handling": 78,
+                "kicking": 70,
+                "reflexes": 80,
+                "speed": 52,
+                "positioning": 77
+            }
+        },
+        {
+            "id": 3,
+            "name": "Andrea Cambiaso",
+            "role": "LB",
+            "roleLabel": "Terzino Sinistro",
+            "number": 27,
+            "nationality": "Italia",
+            "photo": "/assets/andrea-cambiaso.avif",
+            "overall": 83,
+            "stats": {
+                "pace": 79,
+                "shooting": 62,
+                "passing": 78,
+                "dribbling": 80,
+                "defending": 76,
+                "physical": 72
+            }
+        },
+        {
+            "id": 4,
+            "name": "Juan Cabal",
+            "role": "LB",
+            "roleLabel": "Terzino Sinistro",
+            "number": 5,
+            "nationality": "Colombia",
+            "photo": "/assets/juan-cabal.avif",
+            "overall": 78,
+            "stats": {
+                "pace": 81,
+                "shooting": 55,
+                "passing": 70,
+                "dribbling": 74,
+                "defending": 75,
+                "physical": 74
+            }
+        },
+        {
+            "id": 5,
+            "name": "Federico Gatti",
+            "role": "CB_L",
+            "roleLabel": "Centrale Sinistro",
+            "number": 4,
+            "nationality": "Italia",
+            "photo": "/assets/federico-gatti.avif",
+            "overall": 80,
+            "stats": {
+                "pace": 68,
+                "shooting": 45,
+                "passing": 62,
+                "dribbling": 58,
+                "defending": 82,
+                "physical": 84
+            }
+        },
+        {
+            "id": 6,
+            "name": "Pierre Kalulu",
+            "role": "CB_L",
+            "roleLabel": "Centrale Sinistro",
+            "number": 15,
+            "nationality": "Francia",
+            "photo": "/assets/pierre-kalulu.avif",
+            "overall": 79,
+            "stats": {
+                "pace": 80,
+                "shooting": 42,
+                "passing": 65,
+                "dribbling": 60,
+                "defending": 79,
+                "physical": 78
+            }
+        },
+        {
+            "id": 7,
+            "name": "Gleison Bremer",
+            "role": "CB_R",
+            "roleLabel": "Centrale Destro",
+            "number": 3,
+            "nationality": "Brasile",
+            "photo": "/assets/gleison-bremer.avif",
+            "overall": 85,
+            "stats": {
+                "pace": 72,
+                "shooting": 48,
+                "passing": 64,
+                "dribbling": 62,
+                "defending": 86,
+                "physical": 87
+            }
+        },
+        {
+            "id": 8,
+            "name": "Lloyd Kelly",
+            "role": "CB_R",
+            "roleLabel": "Centrale Destro",
+            "number": 14,
+            "nationality": "Inghilterra",
+            "photo": "/assets/lloyd-kelly.avif",
+            "overall": 77,
+            "stats": {
+                "pace": 75,
+                "shooting": 40,
+                "passing": 68,
+                "dribbling": 63,
+                "defending": 77,
+                "physical": 80
+            }
+        },
+        {
+            "id": 9,
+            "name": "Alessandro Bastoni",
+            "role": "CB_R",
+            "roleLabel": "Centrale Destro",
+            "number": 95,
+            "nationality": "Italia",
+            "photo": "/assets/alessandro-bastoni.avif",
+            "overall": 86,
+            "stats": {
+                "pace": 73,
+                "shooting": 50,
+                "passing": 77,
+                "dribbling": 72,
+                "defending": 87,
+                "physical": 82
+            }
+        },
+        {
+            "id": 10,
+            "name": "Nicolas Gonzalez",
+            "role": "RB",
+            "roleLabel": "Terzino Destro",
+            "number": 11,
+            "nationality": "Argentina",
+            "photo": "/assets/nicolas-gonzalez.avif",
+            "overall": 80,
+            "stats": {
+                "pace": 84,
+                "shooting": 68,
+                "passing": 71,
+                "dribbling": 79,
+                "defending": 60,
+                "physical": 74
+            }
+        },
+        {
+            "id": 11,
+            "name": "Manuel Locatelli",
+            "role": "CM",
+            "roleLabel": "Centrocampista",
+            "number": 5,
+            "nationality": "Italia",
+            "photo": "/assets/manuel-locatelli.avif",
+            "overall": 82,
+            "stats": {
+                "pace": 60,
+                "shooting": 68,
+                "passing": 83,
+                "dribbling": 76,
+                "defending": 74,
+                "physical": 75
+            }
+        },
+        {
+            "id": 12,
+            "name": "Khephren Thuram",
+            "role": "CM",
+            "roleLabel": "Centrocampista",
+            "number": 19,
+            "nationality": "Francia",
+            "photo": "/assets/khephren-thuram.avif",
+            "overall": 82,
+            "stats": {
+                "pace": 78,
+                "shooting": 65,
+                "passing": 78,
+                "dribbling": 79,
+                "defending": 76,
+                "physical": 85
+            }
+        },
+        {
+            "id": 20,
+            "name": "Douglas Luiz",
+            "role": "CM",
+            "roleLabel": "Centrocampista",
+            "number": 26,
+            "nationality": "Brasile",
+            "photo": "/assets/douglas-luiz.avif",
+            "overall": 82,
+            "stats": {
+                "pace": 69,
+                "shooting": 76,
+                "passing": 82,
+                "dribbling": 80,
+                "defending": 74,
+                "physical": 76
+            }
+        },
+        {
+            "id": 13,
+            "name": "Teun Koopmeiners",
+            "role": "CAM",
+            "roleLabel": "Trequartista",
+            "number": 8,
+            "nationality": "Olanda",
+            "photo": "/assets/teun-koopmeiners.avif",
+            "overall": 83,
+            "stats": {
+                "pace": 65,
+                "shooting": 80,
+                "passing": 84,
+                "dribbling": 82,
+                "defending": 58,
+                "physical": 70
+            }
+        },
+        {
+            "id": 22,
+            "name": "Timothy Weah",
+            "role": "RW",
+            "roleLabel": "Ala Destra",
+            "number": 22,
+            "nationality": "USA",
+            "photo": "/assets/timothy-weah.avif",
+            "overall": 77,
+            "stats": {
+                "pace": 88,
+                "shooting": 70,
+                "passing": 72,
+                "dribbling": 79,
+                "defending": 58,
+                "physical": 70
+            }
+        },
+        {
+            "id": 14,
+            "name": "Weston McKennie",
+            "role": "CAM",
+            "roleLabel": "Trequartista",
+            "number": 16,
+            "nationality": "USA",
+            "photo": "/assets/weston-mckennie.avif",
+            "overall": 79,
+            "stats": {
+                "pace": 76,
+                "shooting": 70,
+                "passing": 74,
+                "dribbling": 75,
+                "defending": 65,
+                "physical": 78
+            }
+        },
+        {
+            "id": 15,
+            "name": "Kenan Yildiz",
+            "role": "LW",
+            "roleLabel": "Ala Sinistra",
+            "number": 10,
+            "nationality": "Turchia",
+            "photo": "/assets/kenan-yildiz.avif",
+            "overall": 84,
+            "stats": {
+                "pace": 82,
+                "shooting": 79,
+                "passing": 78,
+                "dribbling": 87,
+                "defending": 38,
+                "physical": 62
+            }
+        },
+        {
+            "id": 16,
+            "name": "Francisco Conceicao",
+            "role": "LW",
+            "roleLabel": "Ala Sinistra",
+            "number": 7,
+            "nationality": "Portogallo",
+            "photo": "/assets/francisco-conceicao.avif",
+            "overall": 80,
+            "stats": {
+                "pace": 90,
+                "shooting": 74,
+                "passing": 70,
+                "dribbling": 85,
+                "defending": 35,
+                "physical": 60
+            }
+        },
+        {
+            "id": 17,
+            "name": "Dusan Vlahovic",
+            "role": "ST",
+            "roleLabel": "Attaccante Centrale",
+            "number": 9,
+            "nationality": "Serbia",
+            "photo": "/assets/dusan-vlahovic.avif",
+            "overall": 83,
+            "stats": {
+                "pace": 78,
+                "shooting": 85,
+                "passing": 65,
+                "dribbling": 76,
+                "defending": 32,
+                "physical": 82
+            }
+        },
+        {
+            "id": 18,
+            "name": "Jonathan David",
+            "role": "ST",
+            "roleLabel": "Attaccante Centrale",
+            "number": 30,
+            "nationality": "Canada",
+            "photo": "/assets/jonathan-david.avif",
+            "overall": 81,
+            "stats": {
+                "pace": 80,
+                "shooting": 82,
+                "passing": 68,
+                "dribbling": 78,
+                "defending": 30,
+                "physical": 68
+            }
+        },
+        {
+            "id": 19,
+            "name": "Filip Kostic",
+            "role": "RW",
+            "roleLabel": "Ala Destra",
+            "number": 17,
+            "nationality": "Serbia",
+            "photo": "/assets/filip-kostic.avif",
+            "overall": 78,
+            "stats": {
+                "pace": 76,
+                "shooting": 68,
+                "passing": 80,
+                "dribbling": 77,
+                "defending": 42,
+                "physical": 70
+            }
+        },
+        {
+            "id": 21,
+            "name": "Vasilije Adzic",
+            "role": "CDM",
+            "roleLabel": "Mediano",
+            "number": 40,
+            "nationality": "Montenegro",
+            "photo": "/assets/vasilije-adzic.avif",
+            "overall": 74,
+            "stats": {
+                "pace": 65,
+                "shooting": 60,
+                "passing": 76,
+                "dribbling": 72,
+                "defending": 70,
+                "physical": 68
+            }
+        }
+    ]
+}
