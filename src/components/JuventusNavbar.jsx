@@ -1,7 +1,7 @@
-import { Navbar, NavDropdown, Nav, Container } from 'react-bootstrap'
+import { Navbar, NavDropdown, Nav, Container, Form } from 'react-bootstrap'
 
 
-function JuventusNavbar() {
+function JuventusNavbar({ search, setSearch, nationality, setNationality }) {
     return (
         <Navbar expand="lg" className="juventus-nav" variant="dark">
             <Container fluid>
@@ -23,6 +23,25 @@ function JuventusNavbar() {
                             </NavDropdown.Item>
                         </NavDropdown>
                     </Nav>
+                    <Form className="ms-auto d-flex gap-2">
+                        <Form.Control
+                            type="text"
+                            value={search}
+                            onChange={(event) => setSearch(event.target.value)}
+                            placeholder="Cerca giocatore"
+                        />
+                        <Form.Select
+                            value={nationality}
+                            onChange={(event) => setNationality(event.target.value)}
+                        >
+                            <option value="Tutte">Tutte</option>
+                            <option value="Italia">Italia</option>
+                            <option value="Francia">Francia</option>
+                            <option value="Brasile">Brasile</option>
+                            <option value="USA">USA</option>
+                            <option value="Serbia">Serbia</option>
+                        </Form.Select>
+                    </Form>
                 </Navbar.Collapse>
             </Container>
         </Navbar>
